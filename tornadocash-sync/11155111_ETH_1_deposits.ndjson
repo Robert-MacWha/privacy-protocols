@@ -214,3 +214,4 @@
 {"block_number":12260771,"tx_hash":"0x84e5d3429c2b563dcc63e0fbde74ac174b9d4622c8a8057e8de505b4fcfbafe6","commitment":"0x24fdc4949911c0e8ce22c2447bc5e96edfaecf695be0a91297cb2ea0f6e501d5","leaf_index":213,"timestamp":1796269404}
 {"block_number":12286441,"tx_hash":"0x88676c95d2cbc236dffcfffd92618cd6a6fbdd56ad0093dc4bbdd06727d1385e","commitment":"0x18d65e0706c9dce35ddbc810320f2442be993bc92a85304e1caf47408de62c01","leaf_index":214,"timestamp":1796616144}
 {"block_number":12286441,"tx_hash":"0x88676c95d2cbc236dffcfffd92618cd6a6fbdd56ad0093dc4bbdd06727d1385e","commitment":"0x187d38e25b98494b748dadbefd5f9935c20aeabe6e6ece48206eee9e66b5112e","leaf_index":215,"timestamp":1796616144}
+{"block_number":12308580,"tx_hash":"0xae67a5caf4b22eeff9c2abfe7cd81346f36d6b8070fc79cd9e405e849b1dd0ec","commitment":"0x1b0e6f5966fa8485abdeea7751799bfa7642ece7a263485087fe0dfb22cfe824","leaf_index":216,"timestamp":1796900976}
